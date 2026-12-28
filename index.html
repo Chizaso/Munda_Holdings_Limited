@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Munda Holdings Limited | Technology. Agriculture. Growth.</title>
+    <meta name="description" content="Munda Holdings Limited, Malawi. John Chizaso Nkhata, BSc Computer Science, Director of Technology. Stella C. Kumuyambeni, BSc Agriculture, Director of Agriculture.">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root{--bg:#fff;--text:#111;--muted:#4b5563;--card:#fff;--border:#e5e7eb;--grey:#F3F4F6;--nav:#fff;--green:#14532D;--green2:#1B7A43;--gold:#FFD400;--darkgreen:#0b2e1a}
+        body.dark{--bg:#0b120e;--text:#f9fafb;--muted:#d1d5db;--card:#142019;--border:#26362c;--grey:#101a13;--nav:#0f1f16}
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Josefin Sans',sans-serif}
+        html{scroll-behavior:smooth;scroll-padding-top:110px}
+        body{background:var(--bg);color:var(--text);line-height:1.55;transition:background .3s,color .3s}
+        a{text-decoration:none;color:inherit}img{max-width:100%}
+        .topbar{background:var(--darkgreen);color:#fff;font-size:13px;padding:7px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+        .topbar b{color:var(--gold)}
+        nav{position:sticky;top:0;background:var(--nav);z-index:100;box-shadow:0 5px 20px rgba(0,0,0,.12)}
+        nav div{max-width:1150px;margin:auto;padding:10px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+        .logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--green);line-height:1.1}
+        body.dark .logo{color:var(--gold)}
+        .logo img{width:52px;height:52px;object-fit:contain;background:#fff;border-radius:50%;padding:3px}
+        .logo span{color:var(--text)}.logo small{letter-spacing:3px;color:var(--green2)}
+        .links{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+        .links a{padding:8px 13px;border-radius:20px;font-size:14px;font-weight:600}
+        .links a:hover{background:var(--green);color:#fff}
+        .links .cta{background:var(--gold);color:#111}
+        #themeBtn{border:2px solid var(--green);background:var(--card);color:var(--text);width:42px;height:42px;border-radius:50%;font-size:19px;cursor:pointer}
+        body.dark #themeBtn{border-color:var(--gold)}
+        .hero{background:linear-gradient(90deg,#14532D 55%,#1B7A43);color:#fff}
+        .hero-in{max-width:1150px;margin:auto;padding:55px 5%;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+        .badge{display:inline-block;background:rgba(255,212,0,.18);color:var(--gold);border:1px solid var(--gold);padding:6px 14px;border-radius:20px;font-size:12px;font-weight:700}
+        h1{font-size:54px;line-height:1.05;margin:16px 0}h1 span{color:var(--gold)}
+        .hero p{color:#e5e7eb;font-size:18px;max-width:620px}
+        .btn{background:var(--gold);color:#111;padding:12px 24px;border-radius:30px;font-weight:700;display:inline-block;margin:22px 8px 0 0;border:none;cursor:pointer;font-size:16px}
+        .btn2{border:2px solid #fff;color:#fff;padding:10px 24px;border-radius:30px;font-weight:700;display:inline-block;margin-top:22px}
+        .hero-img{position:relative}
+        .hero-img>img{width:100%;height:430px;object-fit:cover;border-radius:24px;border:5px solid var(--gold)}
+        .hero-logo{position:absolute;left:-18px;bottom:22px;background:#fff;border-radius:18px;padding:10px 14px;display:flex;gap:10px;align-items:center;color:#14532D;font-weight:700;box-shadow:0 15px 35px rgba(0,0,0,.3)}
+        .hero-logo img{width:54px;height:54px;object-fit:contain}
+        .stats{background:var(--gold);color:#111}
+        .stats div{max-width:1150px;margin:auto;padding:20px 5%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;text-align:center}
+        .stats b{font-size:30px;color:#14532D;display:block}.stats span{font-size:13px;font-weight:600}
+        .wrap{max-width:1150px;margin:auto;padding:60px 5%}.center{text-align:center}
+        h2{font-size:34px;color:var(--green)}body.dark h2{color:var(--gold)}
+        h2:after{content:"";display:block;width:65px;height:5px;background:var(--gold);border-radius:10px;margin:8px auto 0}
+        .left h2:after{margin:8px 0 0}
+        .sub{color:var(--muted);margin:14px auto 28px;max-width:780px}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+        .card{background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden;transition:.3s}
+        .card:hover{transform:translateY(-7px);box-shadow:0 18px 35px rgba(0,0,0,.18)}
+        .card img{width:100%;height:210px;object-fit:cover}.card-body{padding:20px}
+        .card h3{color:var(--green);font-size:21px;margin:8px 0}body.dark .card h3{color:var(--gold)}
+        .card p,.card li{color:var(--muted);font-size:15px}ul{padding-left:18px}
+        .tag{display:inline-block;background:var(--green);color:var(--gold);padding:5px 12px;border-radius:20px;font-size:11px;font-weight:700}
+        .about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+        .about img{width:100%;height:420px;object-fit:cover;border-radius:24px}
+        .check{list-style:none;padding:0;margin-top:16px}.check li{padding:7px 0;color:var(--muted)}
+        .check li:before{content:"✓ ";color:var(--green2);font-weight:900}
+        .grey{background:var(--grey)}.service{padding:24px}.service .icon{font-size:38px}
+        .staff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,420px));gap:22px;justify-content:center}
+        .staff{background:var(--card);border:1px solid var(--border);border-top:7px solid var(--green);border-radius:22px;padding:30px 24px;text-align:center;transition:.3s}
+        .staff:hover{transform:translateY(-7px);border-top-color:var(--gold);box-shadow:0 18px 35px rgba(0,0,0,.18)}
+        .staff img{width:170px;height:170px;object-fit:cover;object-position:top;border-radius:50%;border:5px solid var(--gold);background:var(--grey)}
+        .staff h3{color:var(--green);font-size:24px;margin:16px 0 4px}body.dark .staff h3{color:var(--gold)}
+        .role{color:var(--green2);font-weight:700;font-size:16px}body.dark .role{color:var(--gold)}
+        .education{display:inline-block;background:var(--grey);border:1px solid var(--border);padding:8px 16px;border-radius:20px;font-weight:700;font-size:14px;margin-top:12px}
+        .staff p{color:var(--muted);margin-top:12px;font-size:15px}
+        .staff-links{margin-top:16px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+        .staff-links a{padding:9px 18px;border-radius:30px;font-weight:700;font-size:14px;background:var(--gold);color:#111}
+        .staff-links a.green{background:var(--green);color:#fff}
+        .staff-links a.black{background:#111;color:var(--gold)}
+        .video-box{position:relative;max-width:900px;margin:auto;border-radius:24px;overflow:hidden;cursor:pointer;border:5px solid var(--green);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+        .video-box img{width:100%;height:460px;object-fit:cover;display:block;filter:brightness(.75)}
+        .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:92px;height:92px;border-radius:50%;background:var(--gold);color:#111;font-size:38px;display:flex;align-items:center;justify-content:center;animation:pulse 1.8s infinite}
+        @keyframes pulse{0%,100%{box-shadow:0 0 0 8px rgba(255,212,0,.35)}50%{box-shadow:0 0 0 20px rgba(255,212,0,.12)}}
+        .video-title{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;text-align:left}
+        .video-title b{font-size:24px;color:var(--gold)}
+        .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:1000;align-items:center;justify-content:center;padding:18px}
+        .modal.open{display:flex}.modal-box{width:min(960px,100%);position:relative}
+        .modal-box iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:18px;background:#000}
+        .close{position:absolute;top:-52px;right:0;width:44px;height:44px;border:none;border-radius:50%;background:var(--gold);color:#111;font-size:24px;font-weight:900;cursor:pointer}
+        .contact{background:var(--green);color:#fff;border-radius:26px;padding:45px 25px;text-align:center}.contact h2{color:#fff}
+        footer{background:var(--darkgreen);color:#d1d5db;padding:45px 5% 25px}
+        .foot{max-width:1150px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+        footer h3{color:var(--gold);margin-bottom:10px}
+        footer img{width:80px;height:80px;object-fit:contain;background:#fff;border-radius:50%;padding:6px}
+        .copy{text-align:center;border-top:1px solid rgba(255,255,255,.2);margin-top:30px;padding-top:18px;font-size:13px}
+        #topBtn{position:fixed;bottom:22px;right:22px;width:52px;height:52px;border:none;border-radius:50%;background:var(--gold);color:#111;font-size:24px;font-weight:900;cursor:pointer;box-shadow:0 10px 25px rgba(0,0,0,.35);z-index:999;opacity:0;pointer-events:none;transition:.3s}
+        #topBtn.show{opacity:1;pointer-events:auto}
+        @media(max-width:800px){.hero-in,.about{grid-template-columns:1fr}h1{font-size:38px}.hero-img>img{height:300px}.video-box img{height:300px}.links a{padding:6px 8px;font-size:12px}}
+    </style>
+</head>
+<body>
+<div class="topbar"><span>📍 Lilongwe / Kasungu, <b>Malawi</b></span><span>✉️ johnnkhata@gmail.com &nbsp; 📞 +265 991 560 009</span></div>
+<nav><div>
+    <a class="logo" href="#"><img src="logo.jpeg" alt="Logo"><div>MUNDA <span>HOLDINGS</span><br><small>LIMITED</small></div></a>
+    <div class="links"><a href="#about">About</a><a href="#divisions">Divisions</a><a href="#staff">Staff</a><a href="#services">Services</a><a href="#video">Video</a><a href="#contact" class="cta">Contact Us</a><button id="themeBtn">🌙</button></div>
+</div></nav>
+
+<section class="hero"><div class="hero-in">
+    <div><span class="badge">● TECHNOLOGY • AGRICULTURE • DATA</span>
+        <h1>Technology.<br>Agriculture.<br><span>Growth.</span></h1>
+        <p>Munda Holdings Limited builds software systems, networking and CCTV infrastructure, farms and trades crops, and delivers data collection, monitoring and evaluation services in Malawi.</p>
+        <a class="btn" href="#contact">Work With Us →</a>
+        <button class="btn2" style="background:none;cursor:pointer" onclick="openVideo()">▶ Watch Video</button></div>
+    <div class="hero-img"><img src="hero-pic.jpeg" alt="Dummy">
+        <div class="hero-logo"><img src="logo.jpeg" alt="Logo"><div>MUNDA HOLDINGS<br><small style="color:#1B7A43">LIMITED • MALAWI</small></div></div></div>
+</div></section>
+
+<section class="stats"><div>
+    <div><b>10+</b><span>Years ICT Experience</span></div>
+    <div><b>3</b><span>Divisions</span></div>
+    <div><b>2</b><span>Directors</span></div>
+    <div><b>2</b><span>BSc Degrees</span></div>
+</div></section>
+
+<section class="wrap about" id="about">
+    <img src="hero-pic.jpeg" alt="About">
+    <div class="left"><h2>About Munda Holdings</h2>
+        <p class="sub" style="margin-left:0">From the soil to the cloud. We connect farms, businesses and digital systems with practical, reliable solutions built for Malawi.</p>
+        <ul class="check"><li>Software systems and business automation</li><li>Networking, CCTV and IT infrastructure</li><li>Farming, buying and selling crops</li><li>Data collection, surveys, monitoring and evaluation</li></ul>
+        <a class="btn" href="#staff">Meet Our Directors</a></div>
+</section>
+
+<section class="grey"><div class="wrap center" id="divisions">
+    <h2>Our Divisions</h2><p class="sub">One company, three specialised divisions.</p>
+    <div class="grid" style="text-align:left">
+        <div class="card"><img src="network.jpeg" alt="MundaTech"><div class="card-body"><span class="tag">TECHNOLOGY</span><h3>💻 MundaTech</h3><ul><li>Software development</li><li>Networking and CCTV</li><li>IT equipment sales</li><li>Infrastructure management</li></ul></div></div>
+        <div class="card"><img src="agriculture.jpeg" alt="Munda Agro"><div class="card-body"><span class="tag">AGRICULTURE</span><h3>🌱 Munda Agro</h3><ul><li>Farming</li><li>Buying crops from farmers</li><li>Selling and supplying crops</li><li>Fair, reliable trade</li></ul></div></div>
+        <div class="card"><img src="data.jpeg" alt="Munda Data"><div class="card-body"><span class="tag">DATA & PROJECTS</span><h3>📊 Munda Data</h3><ul><li>Data collection and survey design</li><li>Project management</li><li>Monitoring and evaluation</li><li>Reporting and analytics</li></ul></div></div>
+    </div></div></section>
+
+<section class="wrap center" id="staff">
+    <h2>Our Staff</h2><p class="sub">Meet the directors leading Munda Holdings Limited.</p>
+    <div class="staff-grid">
+
+        <div class="staff">
+            <!-- INSERT LATER: upload your pic named john.jpg -->
+            <img src="chiza.jpeg" alt="John Chizaso Nkhata" onerror="this.src='https://placehold.co/400x400/14532D/FFD400?text=JN'">
+            <span class="tag" style="display:block;width:fit-content;margin:16px auto 0">MUNDATECH • MUNDA DATA</span>
+            <h3>John Chizaso Nkhata</h3>
+            <div class="role">Director of Technology</div>
+            <div class="education">🎓 BSc Computer Science</div>
+            <p>ICT Professional and Software Developer with 10+ years in IT infrastructure, networking, databases and technical support. Python and CCNA certified.</p>
+            <p>📧 johnnkhata@gmail.com<br>📞 +265 991 560 009 • +265 881 560 009</p>
+            <div class="staff-links">
+                <a href="https://wa.me/265991560009" target="_blank">WhatsApp</a>
+                <a class="green" href="tel:+265991560009">Call</a>
+                <a class="green" href="mailto:johnnkhata@gmail.com">Email</a>
+                <a class="black" href="https://github.com/jnkhata1" target="_blank">GitHub</a>
+                <!-- INSERT LATER: replace # with Facebook / LinkedIn links -->
+                <a class="black" href="#" target="_blank">Facebook</a>
+                <a class="black" href="#" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+
+        <div class="staff">
+            <!-- INSERT LATER: upload Stella pic named stella.jpg -->
+            <img src="stella.jpg" alt="Stella C. Kumuyambeni" onerror="this.src='https://placehold.co/400x400/1B7A43/FFFFFF?text=SK'">
+            <span class="tag" style="display:block;width:fit-content;margin:16px auto 0">MUNDA AGRO</span>
+            <h3>Stella C. Kumuyambeni</h3>
+            <div class="role">Director of Agriculture</div>
+            <div class="education">🎓 BSc Agriculture</div>
+            <p>Leads Munda Agro: farming operations, buying crops from farmers, crop quality, storage, selling and supplying crops.</p>
+            <p>🌱 Munda Agro, Munda Holdings Limited<br>📞 +265 992 005 458<br>📧 <!-- INSERT LATER: Stella email --> stella@email.com</p>
+            <div class="staff-links">
+                <a href="https://wa.me/265992005458" target="_blank">WhatsApp Stella</a>
+                <a class="green" href="tel:+265992005458">Call</a>
+                <!-- INSERT LATER: replace stella@email.com with real email -->
+                <a class="green" href="mailto:stella@email.com">Email</a>
+                <!-- INSERT LATER: replace # with Facebook / LinkedIn links -->
+                <a class="black" href="#" target="_blank">Facebook</a>
+                <a class="black" href="#" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+
+    </div></section>
+
+<section class="grey"><div class="wrap center" id="video">
+    <h2>Watch Our Video</h2><p class="sub">Click the video, it pops up and starts playing.</p>
+    <div class="video-box" onclick="openVideo()"><img src="https://picsum.photos/seed/mundavideo/1200/650" alt="Video">
+        <div class="play">▶</div><div class="video-title"><b>Munda Holdings Limited</b><br>Technology. Agriculture. Growth.</div></div>
+</div></section>
+
+<section class="wrap center" id="services">
+    <h2>Our Services</h2><p class="sub">Professional services for organisations, businesses and farmers.</p>
+    <div class="grid" style="text-align:left">
+        <div class="card service"><div class="icon">🖥️</div><h3>Software Systems</h3><p>Requisitions, loans, leave, procurement, inventory, projects and reports systems.</p></div>
+        <div class="card service"><div class="icon">🌐</div><h3>Networking & CCTV</h3><p>LAN/WAN, VPN, firewalls, CCTV installation, troubleshooting and support.</p></div>
+        <div class="card service"><div class="icon">🛠️</div><h3>IT Equipment & Support</h3><p>Computers and accessories, installation, maintenance and user training.</p></div>
+        <div class="card service"><div class="icon">🌾</div><h3>Farming & Crop Trading</h3><p>Crop production, buying from farmers and supplying quality crops.</p></div>
+        <div class="card service"><div class="icon">📋</div><h3>Surveys & Data</h3><p>Survey design, field collection, cleaning, quality checks and analysis.</p></div>
+        <div class="card service"><div class="icon">📈</div><h3>Monitoring & Evaluation</h3><p>Indicators, project tracking, evaluation and clear decision reports.</p></div>
+    </div></section>
+
+<section class="grey"><div class="wrap center" id="projects">
+    <h2>Featured Work</h2><p class="sub">Dummy project images, replace with real photos.</p>
+    <div class="grid" style="text-align:left">
+        <div class="card"><img src="https://picsum.photos/seed/kkrms/800/500" alt="Systems"><div class="card-body"><span class="tag">SOFTWARE</span><h3>Business Management Systems</h3><p>ASP.NET Core systems with approvals, reports, charts and exports.</p></div></div>
+        <div class="card"><img src="https://picsum.photos/seed/website1/800/500" alt="Website"><div class="card-body"><span class="tag">WEBSITE • LIVE</span><h3>kumudzikuwale.com</h3><p>Official company website, live on custom domain.</p><a class="btn" href="https://kumudzikuwale.com/" target="_blank">View Live →</a></div></div>
+        <div class="card"><img src="https://picsum.photos/seed/network1/800/500" alt="Network"><div class="card-body"><span class="tag">INFRASTRUCTURE</span><h3>Network & CCTV Projects</h3><p>Enterprise network and CCTV across multiple sites.</p></div></div>
+    </div></div></section>
+
+<section class="wrap" id="contact"><div class="contact">
+    <h2>Let's Work Together</h2>
+    <p style="margin:16px 0;color:#e5e7eb">Munda Holdings Limited, Lilongwe / Kasungu, Malawi<br>Technology: +265 991 560 009<br>Agriculture: +265 992 005 458</p>
+    <a class="btn" href="https://wa.me/265991560009">WhatsApp Technology</a>
+    <a class="btn2" href="https://wa.me/265992005458">WhatsApp Agriculture</a>
+</div></section>
+
+<footer><div class="foot">
+    <div><img src="logo.jpeg" alt="Logo"><h3>Munda Holdings Limited</h3><p>Technology. Agriculture. Growth.</p></div>
+    <div><h3>Directors</h3><p>John Chizaso Nkhata<br><small>Director of Technology<br>🎓 BSc Computer Science</small><br><br>Stella C. Kumuyambeni<br><small>Director of Agriculture<br>🎓 BSc Agriculture</small></p></div>
+    <div><h3>Divisions</h3><p>MundaTech<br>Munda Agro<br>Munda Data</p></div>
+    <div><h3>Contact</h3><p>Lilongwe / Kasungu, Malawi<br>johnnkhata@gmail.com<br>+265 991 560 009<br>+265 992 005 458</p></div>
+</div><div class="copy">© 2026 Munda Holdings Limited. All rights reserved.</div></footer>
+
+<div class="modal" id="videoModal" onclick="if(event.target===this)closeVideo()"><div class="modal-box">
+    <button class="close" onclick="closeVideo()">×</button>
+    <iframe id="videoFrame" title="Video" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+</div></div>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+    const VIDEO_ID='VIDEO_ID';
+    const modal=document.getElementById('videoModal'),frame=document.getElementById('videoFrame');
+    function openVideo(){frame.src='https://www.youtube.com/embed/'+VIDEO_ID+'?autoplay=1&rel=0';modal.classList.add('open');document.body.style.overflow='hidden';}
+    function closeVideo(){frame.src='';modal.classList.remove('open');document.body.style.overflow='';}
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVideo();});
+    const topBtn=document.getElementById('topBtn');
+    window.addEventListener('scroll',()=>{topBtn.classList.toggle('show',window.scrollY>350);});
+    const themeBtn=document.getElementById('themeBtn');
+    function setTheme(dark){document.body.classList.toggle('dark',dark);themeBtn.textContent=dark?'☀️':'🌙';localStorage.setItem('mundaTheme',dark?'dark':'light');}
+    setTheme(localStorage.getItem('mundaTheme')==='dark'||(!localStorage.getItem('mundaTheme')&&window.matchMedia('(prefers-color-scheme: dark)').matches));
+    themeBtn.onclick=()=>setTheme(!document.body.classList.contains('dark'));
+</script>
+</body>
+</html>
